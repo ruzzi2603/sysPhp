@@ -1,93 +1,99 @@
-# CodeIgniter 4 Development
+# Desenvolvimento do CodeIgniter 4
 
-[![Build Status](https://travis-ci.org/codeigniter4/CodeIgniter4.svg?branch=develop)](https://travis-ci.org/codeigniter4/CodeIgniter4)
-[![Coverage Status](https://coveralls.io/repos/github/codeigniter4/CodeIgniter4/badge.svg?branch=develop)](https://coveralls.io/github/codeigniter4/CodeIgniter4?branch=develop)
+[![Status da Build](https://travis-ci.org/codeigniter4/CodeIgniter4.svg?branch=develop)](https://travis-ci.org/codeigniter4/CodeIgniter4)
+[![Estado da Cobertura](https://coveralls.io/repos/github/codeigniter4/CodeIgniter4/badge.svg?branch=develop)](https://coveralls.io/github/codeigniter4/CodeIgniter4?branch=develop)
 <br>
 
-## What is CodeIgniter?
+## O que é o CodeIgniter?
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible, and secure. 
-More information can be found at the [official site](http://codeigniter.com).
+O CodeIgniter é um framework web full-stack em PHP, leve, rápido, flexível e seguro.
 
-This repository holds the source code for CodeIgniter 4 only. 
-Version 4 is a complete rewrite to bring the quality and the code into a more modern version, 
-while still keeping as many of the things intact that has made people love the framework over the years. 
+Mais informações podem ser encontradas no [site oficial](http://codeigniter.com).
 
-**This is pre-release code and should not be used in production sites.**
+Este repositório contém apenas o código-fonte do CodeIgniter 4. A versão 4 é uma reescrita completa para trazer a qualidade e o código para uma versão mais moderna,
 
-More information about the plans for version 4 can be found in [the announcement](http://forum.codeigniter.com/thread-62615.html) on the forums.
+mantendo intactos muitos dos elementos que fizeram com que as pessoas adorassem o framework ao longo dos anos.
 
-### Documentation
+**Este é um código em pré-lançamento e não deve ser utilizado em sites de produção.**
 
-The [User Guide](https://codeigniter4.github.io/userguide/) is the primary documentation for CodeIgniter 4. 
+Mais informações sobre os planos para a versão 4 podem ser encontradas no [anúncio](http://forum.codeigniter.com/thread-62615.html) nos fóruns.
 
-The current **in-progress** User Guide can be found [here](https://codeigniter4.github.io/CodeIgniter4/). 
-As with the rest of the framework, it is a work in progress, and will see changes over time to structure, explanations, etc.
+### Documentação
 
-You might also be interested in the [API documentation](https://codeigniter4.github.io/api/) for the framework components.
+O [User Guide](https://codeigniter4.github.io/userguide/) é a documentação principal do CodeIgniter 4.
 
-## Important Change with index.php
+O Manual do Utilizador atual, **em desenvolvimento**, pode ser encontrado [aqui](https://codeigniter4.github.io/CodeIgniter4/).
 
-index.php is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+Tal como o restante framework, este é um trabalho em progresso e sofrerá alterações ao longo do tempo na sua estrutura, explicações, etc.
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+Poderá também estar interessado na [documentação da API](https://codeigniter4.github.io/api/) dos componentes da framework.
 
-**Please** read the user guide for a better explanation of how CI4 works!
-The user guide updating and deployment is a bit awkward at the moment, but we are working on it!
+## Alteração importante no index.php
 
-## Repository Management
+O ficheiro index.php já não está na raiz do projeto! Foi movido para dentro da pasta *public*,
+para maior segurança e separação dos componentes.
 
-We use Github issues to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+Isto significa que deve configurar o seu servidor web para "apontar" para a pasta *public* do seu projeto,
+e não para a raiz do projeto. Uma prática melhor seria configurar um host virtual para apontar para lá. Uma má prática seria apontar o seu servidor web para a raiz do projeto e esperar aceder ao *public/...*, uma vez que o resto da sua lógica e o
+ frameworks estão expostos.
 
-If you raise an issue here that pertains to support or a feature request, it will
-be closed! If you are not sure if you have found a bug, raise a thread on the forum first -
-someone else may have encountered the same thing.
+**Por favor** leia o guia do utilizador para uma melhor explicação de como funciona o CI4!
 
-Before raising a new Github issue, please check that your bug hasn't already
-been reported or fixed. 
+A atualização e a implementação do guia do utilizador estão um pouco complicadas neste momento, mas estamos a trabalhar nisso!
 
-We use pull requests (PRs) for CONTRIBUTIONS to the repository.
-We are looking for contributions that address one of the reported bugs or
-approved work packages.
+## Gestão de Repositório
 
-Do not use a PR as a form of feature request.
-Unsolicited contributions will only be considered if they fit nicely
-into the framework roadmap.
-Remember that some components that were part of CodeIgniter 3 are being moved
-to optional packages, with their own repository.
+Utilizamos o Github Issues para acompanhar os **BUGS** e os pacotes de trabalho de **DESENVOLVIMENTO** aprovados.
 
-## Contributing
+Utilizamos o nosso [fórum](http://forum.codeigniter.com) para fornecer SUPORTE e discutir
+PEDIDOS DE RECURSOS.
 
-We **are** accepting contributions from the community!
+Se abrir uma issue aqui relacionada com suporte ou com um pedido de recurso, ela
+será encerrada! Se não tiver a certeza se encontrou um bug, abra primeiro um tópico no fórum -
+alguém pode ter encontrado o mesmo problema.
 
-We will try to manage the process somewhat, by adding a ["help wanted" label](https://github.com/codeigniter4/CodeIgniter4/labels/help%20wanted) to those that we are 
-specifically interested in at any point in time. Join the discussion for those issues and let us know 
-if you want to take the lead on one of them.
+Antes de abrir uma nova issue no Github, verifique se o seu bug já não foi
+relatado ou corrigido.
 
-At this time, we are not looking for out-of-scope contributions, only those that would be considered part of our controlled evolution!
+Usamos pull requests (PRs) para CONTRIBUIÇÕES para o repositório.
+Estamos à procura de contribuições que abordem um dos bugs reportados ou
+pacotes de trabalho aprovados.
 
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the user guide.
+Não utilize um PR como forma de pedido de recurso.
 
-## Server Requirements
+As contribuições não solicitadas serão consideradas apenas se se enquadrarem bem
+no roadmap do framework.
 
-PHP version 7.2 or higher is required, with the following extensions installed: 
+Recorde-se que alguns componentes que faziam parte do CodeIgniter 3 estão a ser movidos
+para pacotes opcionais, com os seus próprios repositórios.
 
+## Contribuindo
+
+Estamos a **aceitar** contribuições da comunidade!
+
+Tentaremos gerir o processo, adicionando um label ["help wanted"](https://github.com/codeigniter4/CodeIgniter4/labels/help%20wanted) àqueles em que nos 
+especificamente interessados em determinado momento. Participe na discussão destes problemas e avise-nos 
+se quiser liderar algum deles.
+
+Neste momento, não estamos à procura de contribuições fora do âmbito, apenas aquelas que seriam consideradas parte da nossa evolução controlada!
+
+Por favor, leia a secção [*Contribuindo para o CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) no manual do utilizador.
+
+## Requisitos do Servidor
+
+É necessário o PHP versão 7.2 ou superior, com as seguintes extensões instaladas:
 
 - [intl](http://php.net/manual/en/intl.requirements.php)
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+- [libcurl](http://php.net/manual/en/curl.requirements.php) se planeia utilizar a biblioteca HTTP\CURLRequest
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+Além disso, certifique-se de que as seguintes extensões estão ativadas no seu PHP:
 
-- json (enabled by default - don't turn it off)
-- xml (enabled by default - don't turn it off)
+- json (ativado por defeito - não desativar)
+- xml (ativado por defeito - não desativar)
 - [mbstring](http://php.net/manual/en/mbstring.installation.php)
 - [mysqlnd](http://php.net/manual/en/mysqlnd.install.php)
 
-## Running CodeIgniter Tests
+## Executando Testes do CodeIgniter
 
-Information on running the CodeIgniter test suite can be found in the [README.md](tests/README.md) file in the tests directory.
+As informações sobre como executar o conjunto de testes do CodeIgniter podem ser encontradas no Ficheiro [README.md](tests/README.md) no diretório de testes.
+ 
